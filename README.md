@@ -1,2 +1,2 @@
 # weronikasokol
-Weronika Sokol web p;age
+Weronika Sokol web page
