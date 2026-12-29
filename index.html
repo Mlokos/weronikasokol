@@ -5,6 +5,29 @@
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="css/nav.css">
     <link rel="stylesheet" type="text/css" href="css/socialIcon.css">
+    <style>
+        html {
+            height: 100%;
+        }
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-image: linear-gradient(
+                rgba(0, 0, 0, 0.5),
+                rgba(0, 0, 0, 0.5)
+            ), url("img/picture/ex.jpeg");
+            background-size: cover;
+            height: 100vh;
+        }
+        main {
+            font-family: 'Times New Roman', Times, serif;
+            color: white;
+            filter: brightness(95%);
+            display: grid;
+            place-items: center;
+            height: calc(100vh - 4em);
+        }
+    </style>
     <title>Weronika Sokół</title>
 </head>
 <body>
@@ -19,11 +42,15 @@
             </ul>
         </nav>
     </header>
-    <h1>Weronika Sokół</h1>
-    <hr>
-    <h2>Portfolio</h2>
-    <ul>
-        <li class="socialIconList"><a href="https://www.instagram.com/soko_wero/"><img class="socialIcon" src="img/icons/Instagram_Glyph_White.svg" alt="Instagram Weroniki Sokół"></a></li>
-        <li class="socialIconList"><a href="https://www.facebook.com/weronika.swietek.94"><img class="socialIcon" src="img/icons/Facebook_Logo_Secondary.png" alt="Facebook Weroniki Sokół"></a></li>
-    </ul>
+    <main>
+        <div>
+            <h1>Weronika Sokół</h1>
+            <hr>
+            <h2>Portfolio</h2>
+            <ul id="socialIconList">
+                <li class="socialIconListItem"><a href="https://www.instagram.com/soko_wero/"><img class="socialIcon" src="img/icons/Instagram_Glyph_White.svg" alt="Instagram Weroniki Sokół"></a></li>
+                <li class="socialIconListItem"><a href="https://www.facebook.com/weronika.swietek.94"><img class="socialIcon" src="img/icons/Facebook_Logo_Secondary.png" alt="Facebook Weroniki Sokół"></a></li>
+            </ul>
+        </div>
+    </main>
 </body>

@@ -1,7 +1,6 @@
 body {
     margin: 0;
     padding: 0;
-    text-align: center;
 }
 
 header {
@@ -27,6 +26,10 @@ nav ul li a {
     color: inherit;
     display: block;
     padding: 1em;
+}
+
+nav ul li a:hover {
+    background-color: darkgray;
 }
 
 h1 {
