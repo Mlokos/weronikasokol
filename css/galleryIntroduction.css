@@ -1,0 +1,26 @@
+h1 {
+    text-align: center;
+}
+h2, h3 {
+    font-size: 4em;
+    margin: 0;
+    color: white;
+    filter: brightness(95%)
+}
+p {
+    margin: 1em 20%;
+    font-size: 1.5em;
+}
+div {
+    text-align: center;
+}
+button {
+    margin: 1em;
+}
+.backgroundImage {
+    background-attachment: fixed;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

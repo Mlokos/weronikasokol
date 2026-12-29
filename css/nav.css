@@ -9,6 +9,10 @@ header {
     background-color: black;
 }
 
+nav {
+    font-family: sans-serif;
+}
+
 nav ul {
     margin: 0;
     padding: 0;
