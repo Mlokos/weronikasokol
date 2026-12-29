@@ -16,6 +16,12 @@ div {
 }
 button {
     margin: 1em;
+    margin-top: 0;
+    margin-bottom: 2em;
+    padding: 0.5em;
+    background-color: rgb(255, 21, 60);
+    font-size: 1.2em;
+    border-radius: 15px;
 }
 .backgroundImage {
     background-attachment: fixed;
