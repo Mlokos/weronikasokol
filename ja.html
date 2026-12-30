@@ -11,6 +11,27 @@
             object-fit: cover;
             border-radius: 50%;
         }
+        #profileInfo {
+            position: sticky;
+            top: 10%;
+            float: left;
+            text-align: center;
+            margin-left: 20%;
+        }
+        #achievements {
+            margin-left: 50%;
+            margin-right: 20%
+        }
+        h1 {
+            text-align: center;
+            font-size: 300%;
+        }
+        h2, h3 {
+            font-size: 200%;
+        }
+        p {
+            font-size: 1.3em;
+        }
     </style>
 </head>
 <body>
@@ -27,28 +48,32 @@
     </header>
     <main>
         <h1>O mnie</h1>
-        <img id="profilePicture" width="200" height="200" src="img/picture/ex.jpeg" alt="Weronika Sokół">
-        <p><strong>Weronika Sokół</strong>, 1996r.</p>
-        <p>w.swietek@interia.pl</p>
-        <ul id="socialIconList">
-            <li class="socialIconListItem"><a href="https://www.instagram.com/soko_wero/"><img class="socialIcon" src="img/icons/Instagram_Glyph_White.svg" alt="Instagram Weroniki Sokół"></a></li>
-            <li class="socialIconListItem"><a href="https://www.facebook.com/weronika.swietek.94"><img class="socialIcon" src="img/icons/Facebook_Logo_Secondary.png" alt="Facebook Weroniki Sokół"></a></li>
-        </ul>
-        <p>Ukończyłam krakowską Akademię Sztuk Pięknych w pracowniach dr hab. Mirosława Sikorskiego oraz dr hab. Bogusława Bachorczyka (2022).</p>
-        <p>Zajmuję się malarstwem, fotografią, tworzę obiekty. Nawiązuję do relacji człowieka z naturą. Badam granice i zależności między tymi sferami, a także pojęciami „naturalności” „sztuczności” i „kultury” świadomie nie stawiając między nimi przecinków. Wykorzystuję w tym celu szerokie spektrum skojarzeń jakie budzi we mnie ciało, cielesność i roślinność.</p>
-        <h2>Wybrane wystawy i projekty artystyczne</h2>
-        <h3>2021</h3>
-        <p><strong>Krocz ze mną</strong>, wystawa zbiorowa, Galeria ASP, Kraków.</p>
-        <p><strong>Nagroda główna I edycji konkursu CX ART</strong> oraz wystawa pokonkursowa, siedziba firmy Consultronix, Kraków.</p>
-        <p>Stypendium na realizację projektu wystawienniczego <strong>Ziemia obiecana</strong> w ramach Open Eyes Art, UEK, Kraków.</p>
-        <h3>2020</h3>
-        <p><strong>Antropocen</strong>, wystawa zbiorowa, Galeria Re, MOCAK, Kraków.</p>
-        <p><strong>Biennale Rysunku Studenckiego</strong>, wystawa wirtualna zbiorowa, Galeria Wozownia, UMK, Toruń.</p>
-        <p><strong>To nie tak!</strong>, wystawa zbiorowa, Muzeum Fotografii MuFo, Kraków.</p>
-        <p>Wyróżnienie na <strong>Twoja wystawa na Famie</strong>, wystawa wirtualna zbiorowa, Świnoujście.</p>
-        <h3>2019</h3>
-        <p><strong>W przestrzeń nieznaną</strong>, wystawa zbiorowa w ramach KRAKERS Cracow Art Week, WBP, Kraków.</p>
-        <p><strong>Rzeczy, których nie wyrzuciłem</strong>, wystawa zbiorowa, Galeria Drugie Piętro, ASP, Kraków.</p>
-        <p><strong>Pamięć morza</strong>, wystawa zbiorowa w ramach projektu artystycznego <strong>Przestrzeń alternatywna dla działań artystycznych</strong>, Muzeum Żup Krakowskich w Wieliczce, Galeria Fundacji Tytano, Kraków.</p>
+        <div id="profileInfo">
+            <img id="profilePicture" width="200" height="200" src="img/picture/ex.jpeg" alt="Weronika Sokół">
+            <p><strong>Weronika Sokół</strong>, 1996r.</p>
+            <p>w.swietek@interia.pl</p>
+            <ul id="socialIconList">
+                <li class="socialIconListItem"><a href="https://www.instagram.com/soko_wero/"><img class="socialIcon" src="img/icons/Instagram_Glyph_White.svg" alt="Instagram Weroniki Sokół"></a></li>
+                <li class="socialIconListItem"><a href="https://www.facebook.com/weronika.swietek.94"><img class="socialIcon" src="img/icons/Facebook_Logo_Secondary.png" alt="Facebook Weroniki Sokół"></a></li>
+            </ul>
+        </div>
+        <div id="achievements">
+            <p>Ukończyłam krakowską Akademię Sztuk Pięknych w pracowniach dr hab. Mirosława Sikorskiego oraz dr hab. Bogusława Bachorczyka (2022).</p>
+            <p>Zajmuję się malarstwem, fotografią, tworzę obiekty. Nawiązuję do relacji człowieka z naturą. Badam granice i zależności między tymi sferami, a także pojęciami „naturalności” „sztuczności” i „kultury” świadomie nie stawiając między nimi przecinków. Wykorzystuję w tym celu szerokie spektrum skojarzeń jakie budzi we mnie ciało, cielesność i roślinność.</p>
+            <h2>Wybrane wystawy i projekty artystyczne</h2>
+            <h3>2021</h3>
+            <p><strong>Krocz ze mną</strong>, wystawa zbiorowa, Galeria ASP, Kraków.</p>
+            <p><strong>Nagroda główna I edycji konkursu CX ART</strong> oraz wystawa pokonkursowa, siedziba firmy Consultronix, Kraków.</p>
+            <p>Stypendium na realizację projektu wystawienniczego <strong>Ziemia obiecana</strong> w ramach Open Eyes Art, UEK, Kraków.</p>
+            <h3>2020</h3>
+            <p><strong>Antropocen</strong>, wystawa zbiorowa, Galeria Re, MOCAK, Kraków.</p>
+            <p><strong>Biennale Rysunku Studenckiego</strong>, wystawa wirtualna zbiorowa, Galeria Wozownia, UMK, Toruń.</p>
+            <p><strong>To nie tak!</strong>, wystawa zbiorowa, Muzeum Fotografii MuFo, Kraków.</p>
+            <p>Wyróżnienie na <strong>Twoja wystawa na Famie</strong>, wystawa wirtualna zbiorowa, Świnoujście.</p>
+            <h3>2019</h3>
+            <p><strong>W przestrzeń nieznaną</strong>, wystawa zbiorowa w ramach KRAKERS Cracow Art Week, WBP, Kraków.</p>
+            <p><strong>Rzeczy, których nie wyrzuciłem</strong>, wystawa zbiorowa, Galeria Drugie Piętro, ASP, Kraków.</p>
+            <p><strong>Pamięć morza</strong>, wystawa zbiorowa w ramach projektu artystycznego <strong>Przestrzeń alternatywna dla działań artystycznych</strong>, Muzeum Żup Krakowskich w Wieliczce, Galeria Fundacji Tytano, Kraków.</p>
+        </div>
     </main>
 </body>
